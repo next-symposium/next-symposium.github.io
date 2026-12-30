@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12243c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>학술회 홈페이지 편집</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./editor.css">
+  <script src="./editor.js" type="module"></script>
+</head>
+<body class="editor-page">
+  <header class="header">
+    <div class="wrap editor-top">
+      <a class="brand" href="./" target="_blank" rel="noopener">
+        <span>학술회 홈페이지</span>
+      </a>
+      <a class="button button-small" href="./" target="_blank" rel="noopener">방문 화면 열기</a>
+    </div>
+  </header>
+
+  <main class="wrap editor-main">
+    <div class="editor-heading">
+      <div>
+        <h1>홈페이지 편집</h1>
+        <p id="mode-note">행사 정보를 불러오는 중입니다.</p>
+      </div>
+      <div class="editor-actions" id="editor-actions" hidden>
+        <button type="button" class="button button-small" id="import-button">content.json 불러오기</button>
+        <input type="file" id="import-input" accept=".json,application/json" hidden>
+        <button type="button" class="button button-small" id="export-button">content.json 다운로드</button>
+        <button type="button" class="button button-small" id="copy-button" hidden>JSON 복사</button>
+        <a class="button button-small" id="github-link" target="_blank" rel="noopener noreferrer" hidden>GitHub에서 편집</a>
+        <button class="button" type="submit" form="editor-form" id="save-button" hidden>저장하고 적용</button>
+      </div>
+    </div>
+
+    <p class="editor-status" id="editor-status" role="status" aria-live="polite"></p>
+
+    <div class="editor-layout">
+      <form id="editor-form" class="editor-form" hidden>
+        <nav class="editor-nav" aria-label="편집 항목">
+          <a href="#edit-event">행사 정보</a>
+          <a href="#edit-universities">참여 대학</a>
+          <a href="#edit-program">프로그램</a>
+          <a href="#edit-registration">참가 안내</a>
+          <a href="#edit-notices">공지 및 문의</a>
+          <a href="#edit-gallery">갤러리</a>
+        </nav>
+
+        <section class="panel" id="edit-event" aria-labelledby="edit-event-heading">
+          <h2 id="edit-event-heading">행사 정보</h2>
+          <p class="panel-note">부제와 행사 소개에서 여러 구절을 강조하려면 한 줄에 하나씩 입력하세요.</p>
+          <div class="fields" id="event-fields"></div>
+        </section>
+
+        <section class="panel" id="edit-universities" aria-labelledby="edit-universities-heading">
+          <div class="panel-heading">
+            <h2 id="edit-universities-heading">참여 대학</h2>
+            <button type="button" class="button button-small" data-add="universities">대학 추가</button>
+          </div>
+          <div class="row-list" id="universities-fields"></div>
+        </section>
+
+        <section class="panel" id="edit-program" aria-labelledby="edit-program-heading">
+          <div class="panel-heading">
+            <h2 id="edit-program-heading">프로그램</h2>
+            <button type="button" class="button button-small" data-add="program">프로그램 추가</button>
+          </div>
+          <div class="row-list" id="program-fields"></div>
+        </section>
+
+        <section class="panel" id="edit-registration" aria-labelledby="edit-registration-heading">
+          <h2 id="edit-registration-heading">참가 안내</h2>
+          <p class="panel-note">신청 폼이 준비되면 응답자용 링크를 입력하세요.</p>
+          <div class="fields" id="registration-fields"></div>
+        </section>
+
+        <section class="panel" id="edit-notices" aria-labelledby="edit-notices-heading">
+          <div class="panel-heading">
+            <h2 id="edit-notices-heading">공지 및 문의</h2>
+            <button type="button" class="button button-small" data-add="notices">공지 추가</button>
+          </div>
+          <div class="row-list" id="notices-fields"></div>
+          <div class="fields" id="contact-fields"></div>
+        </section>
+
+        <section class="panel" id="edit-gallery" aria-labelledby="edit-gallery-heading">
+          <div class="panel-heading">
+            <h2 id="edit-gallery-heading">갤러리</h2>
+            <button type="button" class="button button-small" id="gallery-upload-button" data-add="gallery">사진 추가</button>
+            <input type="file" id="gallery-upload-input" accept="image/*" multiple hidden>
+          </div>
+          <p class="editor-status" id="gallery-upload-status" role="status" hidden></p>
+          <div class="row-list" id="gallery-fields"></div>
+        </section>
+      </form>
+
+      <aside class="preview-panel" aria-labelledby="preview-heading">
+        <div class="preview-head">
+          <h2 id="preview-heading">실시간 미리보기</h2>
+          <div class="preview-controls">
+            <button type="button" class="button button-small" id="preview-home">홈 미리보기</button>
+            <div class="size-options" aria-label="미리보기 화면 크기">
+              <button type="button" data-size="desktop" aria-pressed="true">넓게</button>
+              <button type="button" data-size="mobile" aria-pressed="false">모바일</button>
+            </div>
+          </div>
+        </div>
+        <div class="preview-stage" id="preview-stage">
+          <iframe id="preview-frame" src="./?preview=1" title="수정 중인 학술회 홈페이지"></iframe>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

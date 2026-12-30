@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="6개 대학 연합 학술회 참여 연구실의 책임교수와 학생 소개">
+  <meta name="theme-color" content="#12243c">
+  <title>참여 대학 연구실 소개</title>
+  <link rel="stylesheet" href="./styles.css?v=64b9c6b2a8">
+  <link rel="stylesheet" href="./university.css">
+  <script src="./university.js?v=94fb40c30c" type="module"></script>
+</head>
+<body class="university-page">
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="header">
+    <div class="wrap header-inner profile-header">
+      <a class="brand" id="profile-home" href="./" aria-label="학술회 홈" hidden></a>
+      <a class="button button-small" id="profile-back" href="./universities.html">참여 대학 목록</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <p class="wrap load-status" id="load-status" role="status">연구실 정보를 불러오는 중입니다.</p>
+
+    <section class="wrap profile-missing" id="profile-missing" hidden>
+      <h1>연구실 소개를 찾을 수 없습니다</h1>
+      <a id="profile-missing-back" href="./universities.html">참여 대학 목록 보기</a>
+    </section>
+
+    <div id="profile-content" hidden>
+      <section class="profile-hero" aria-labelledby="profile-school">
+        <div class="wrap profile-hero-inner">
+          <div class="profile-identity">
+            <div class="profile-emblem" id="profile-emblem" hidden></div>
+            <div>
+              <h1 id="profile-school"></h1>
+              <p id="profile-lab" hidden></p>
+            </div>
+          </div>
+          <a class="button button-ghost" id="profile-website" target="_blank" rel="noopener noreferrer" hidden>연구실 홈페이지</a>
+        </div>
+      </section>
+
+      <div class="wrap profile-body">
+        <section class="profile-section" id="profile-lab-overview" aria-labelledby="profile-lab-title" hidden>
+          <h2 id="profile-lab-title">연구실 소개</h2>
+          <p class="profile-lab-description" id="profile-lab-description"></p>
+        </section>
+        <section class="profile-section" aria-labelledby="profile-pi-title">
+          <h2 id="profile-pi-title">책임교수 <span>(PI)</span></h2>
+          <div id="profile-pi"></div>
+        </section>
+        <section class="profile-section" aria-labelledby="profile-student-title">
+          <h2 id="profile-student-title">참여 학생</h2>
+          <ul class="profile-students" id="profile-students"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
