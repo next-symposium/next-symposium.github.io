@@ -1,5 +1,5 @@
 import { secureLink, textSizeOrNull, universityLogo } from "./model.js";
-import { byId, connectContent, logoImage, node, pageHref } from "./view.js?v=82f5801618";
+import { byId, connectContent, logoImage, node, pageHref } from "./view.js?v=aa8cb7244f";
 
 const schoolId = new URLSearchParams(window.location.search).get("school");
 const universityList = pageHref("./universities.html");

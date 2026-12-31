@@ -1,5 +1,5 @@
 import { presentationTitleSize, secureLink, universityLogo, universityPageHref, validEmail, validTitleColor } from "./model.js";
-import { byId, connectContent, logoImage, node, pageHref, preview } from "./view.js?v=82f5801618";
+import { byId, connectContent, logoImage, node, pageHref, preview } from "./view.js?v=aa8cb7244f";
 
 let content;
 let activeFilter = "전체";

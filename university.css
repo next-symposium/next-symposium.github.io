@@ -12,7 +12,8 @@
 .profile-person { height: 100%; padding: 1.2rem 1.3rem; border: 1px solid var(--line); border-radius: .55rem; }
 .profile-person.has-portrait { display: grid; grid-template-columns: min(34%, 11rem) minmax(0, 1fr); align-items: start; align-content: start; gap: clamp(.7rem, 2vw, 1.05rem); }
 #profile-pi .profile-person.has-portrait { grid-template-columns: min(34%, 14rem) minmax(0, 1fr); }
-.person-photo { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 38%; border-radius: .5rem; background: var(--soft); }
+.person-photo { display: block; width: 100%; height: auto; border-radius: .5rem; background: var(--soft); }
+.profile-students .person-photo { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 38%; }
 .profile-person h3 { margin: 0; font-size: 1.2rem; line-height: 1.28; letter-spacing: -.045em; }
 #profile-pi .profile-person { border-color: #c8d7e9; background: #f1f6fc; }
 .profile-person p { margin: .48rem 0 0; color: var(--muted); }

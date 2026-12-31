@@ -1,6 +1,6 @@
 import { categories, contentWithPagePhotos, emptyPerson, emptyUniversityProfile, maxContentBytes, maxUniversities, nextUniversityId, presentationTitleSizes, textSizeLimits, universityPageHref, validateContent } from "./model.js";
 import { galleryPhotoDataUrl, portraitDataUrl } from "./portraits.js";
-import { node } from "./view.js";
+import { node } from "./view.js?v=aa8cb7244f";
 
 const byId = (id) => document.getElementById(id);
 const hosted = document.querySelector('meta[name="symposium-host"]')?.content === "live";
@@ -282,6 +282,7 @@ function researchProfileFields(university) {
   renderStudents();
 
   const pi = personEditor(profile.pi, "책임교수(PI)", "소속·직함");
+  pi.classList.add("faculty-profile-fields");
   pi.append(facultySectionsEditor(profile.pi));
   section.append(
     previewLink,

@@ -41,6 +41,7 @@
 .faculty-size-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: .58rem; }
 .photo-editor { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .75rem; min-width: 0; }
 .photo-editor-preview { display: block; width: 5rem; height: 5rem; object-fit: cover; object-position: center 38%; border-radius: .35rem; background: var(--soft); }
+.faculty-profile-fields .photo-editor-preview { width: auto; height: auto; max-width: 5rem; max-height: 5rem; object-fit: contain; }
 #gallery-fields .photo-editor-preview { width: 7rem; height: 5rem; object-position: center; }
 .photo-editor-controls { display: grid; flex: 1 1 12rem; min-width: 0; gap: .3rem; }
 .photo-editor-controls .remove-button { justify-self: start; }
